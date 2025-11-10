@@ -1,0 +1,71 @@
+body {
+    background-color: #141414;
+    color: #fff;
+    font-family: Arial, sans-serif;
+}
+
+.hero {
+    background: url('../images/what-is-software-CA-Capterra-Header.png') no-repeat center center/cover;
+    height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.movie-section {
+    margin: 40px 0;
+}
+
+.movie-section h2 {
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+}
+
+.movie-row {
+    display: flex;
+    overflow-x: auto;
+    gap: 15px;
+    padding-bottom: 10px;
+}
+
+.movie {
+    flex: 0 0 auto;
+    width: 200px;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.2s;
+}
+
+.movie img {
+    width: 100%;
+    display: block;
+}
+
+.movie:hover {
+    transform: scale(1.1);
+}
+
+.info-box {
+    background-color: #222;
+    padding: 20px;
+    margin-top: 30px;
+    border-radius: 8px;
+}
+
+ul li a {
+    color: #e50914;
+    text-decoration: none;
+}
+
+ul li a:hover {
+    text-decoration: underline;
+}
